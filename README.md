@@ -23,8 +23,6 @@ NEURAL_NETWORK/
 ├── neural_network.py # core NeuralNetwork class definition
 └── README.md # this documentation file
 
-yaml
-Copy code
 
 ---
 
@@ -124,14 +122,8 @@ self.activation_function = sigmoid
 📷 Example Output
 Once running, your webcam window will look like this:
 
-markdown
-Copy code
-[Webcam feed]
--------------------------
-| Predicted digit: 7    |
--------------------------
-Example prediction on image:
-!Screenshot.png
+
+!/Screenshot.png
 bash
 Copy code
 The network predicts: 5
