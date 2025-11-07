@@ -1,4 +1,7 @@
 # 🧠 Neural Network from Scratch — MNIST Digit Recognition
+According to the book chapters MMake Your Own Neural Network: A Gentle Journey Through the Mathematics of Neural Networks, and Making Your Own Using the Python Computer Language
+Book by Tariq Rashid
+
 
 This project implements a **Feed-Forward Neural Network (FNN)** from scratch using **NumPy and SciPy** for digit recognition on the **MNIST dataset**.
 
