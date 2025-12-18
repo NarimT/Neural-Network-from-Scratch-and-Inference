@@ -95,6 +95,8 @@ python 23.py
 
 You can also test the model on a saved image (e.g., `IMG_2900.jpg`):
 
+<img src="IMG_2900.jpg" alt="Screenshot" width="200" />
+
 ```python
 import cv2 as cv
 import joblib
@@ -171,7 +173,7 @@ Once running, your webcam window will look like this:
 
 **Console output:**
 ```
-The network predicts: 5
+The network predicts: 7
 ```
 
 ---
